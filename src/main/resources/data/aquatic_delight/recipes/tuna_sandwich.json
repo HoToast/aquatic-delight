@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      { "item": "aquatic_delight:cooked_bluefin_tuna_slice" },
+      { "item": "aquatic_delight:cooked_skipjack_tuna_slice" }
+    ],
+    { "item": "minecraft:egg" },
+    { "item": "minecraft:bread" },
+    { "tag": "aquatic_delight:sandwich_vegetables" }
+  ],
+  "result": {
+    "item": "aquatic_delight:tuna_sandwich",
+    "count": 1
+  }
+}

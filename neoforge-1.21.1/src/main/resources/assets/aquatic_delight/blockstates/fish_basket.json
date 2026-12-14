@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "aquatic_delight:block/fish_basket"
+    },
+    "facing=east": {
+      "model": "aquatic_delight:block/fish_basket",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "aquatic_delight:block/fish_basket",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "aquatic_delight:block/fish_basket",
+      "y": 270
+    }
+  }
+}

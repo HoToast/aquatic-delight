@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "aquatic_delight:skipjack_tuna_slice"
+    },
+    {
+      "item": "aquatic_delight:skipjack_tuna_slice"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "id": "aquatic_delight:skipjack_tuna_nigiri",
+    "count": 2
+  }
+}

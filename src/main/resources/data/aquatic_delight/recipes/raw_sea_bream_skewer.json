@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "aquatic_delight:skewers"
+    },
+    {
+      "item": "aquatic_expansion:raw_sea_bream"
+    },
+    {
+      "tag": "aquatic_delight:scallion_ingredients"
+    }
+  ],
+  "result": {
+    "item": "aquatic_delight:raw_sea_bream_skewer",
+    "count": 1
+  }
+}

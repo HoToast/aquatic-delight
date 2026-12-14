@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.2,
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:toothfish_fillet"
+    },
+    {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "item": "minecraft:milk_bucket"
+        },
+        {
+          "item": "farmersdelight:milk_bottle"
+        }
+      ]
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "aquatic_delight:creamy_toothfish",
+    "count": 1
+  }
+}

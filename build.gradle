@@ -1,0 +1,183 @@
+plugins {
+    id 'java'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '7.0.41'
+    id 'net.minecraftforge.renamer' version '1.1.8'
+}
+
+group = mod_group_id
+version = mod_version
+base.archivesName = mod_id
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+sourceSets {
+    main.resources.srcDir 'src/generated/resources'
+    smoke {
+        compileClasspath += main.output + main.compileClasspath
+        runtimeClasspath += main.output + main.runtimeClasspath
+    }
+}
+
+def withCurios = !providers.gradleProperty('withoutCurios').isPresent()
+def smokeTest = providers.gradleProperty('smoke').isPresent()
+def jeiSmoke = smokeTest && providers.gradleProperty('jeiSmoke').isPresent()
+if (jeiSmoke) sourceSets.smoke.java.srcDir 'src/jeiSmoke/java'
+def finaleOnly = smokeTest && providers.gradleProperty('finaleOnly').isPresent()
+if (finaleOnly && jeiSmoke) sourceSets.smoke.java.include '**/FinaleJeiSmoke.java', '**/FinaleSpec.java'
+else sourceSets.smoke.java.exclude '**/FinaleJeiSmoke.java'
+def bluefinOnly = smokeTest && providers.gradleProperty('bluefinOnly').isPresent()
+if (bluefinOnly && jeiSmoke) sourceSets.smoke.java.include '**/BluefinJeiSmoke.java'
+else sourceSets.smoke.java.exclude '**/BluefinJeiSmoke.java'
+def curiosPeer = smokeTest && withCurios && providers.gradleProperty('curiosPeer').isPresent()
+if (curiosPeer) sourceSets.smoke.resources.srcDir 'src/curiosPeer/resources'
+def surveySeed = providers.gradleProperty('surveySeed').map { Long.parseLong(it) }.orNull
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+    runs {
+        register('client') {
+            workingDir.set(layout.projectDirectory.dir(jeiSmoke ? 'run/fish-jei' : 'run/client'))
+            if (jeiSmoke) args '--quickPlaySingleplayer', 'Board'
+            args '--width', '1152', '--height', '648'
+            if (smokeTest) {
+                systemProperty 'aquaticdelight.expectCurios', withCurios.toString()
+                mods.register(mod_id) { sources(sourceSets.main, sourceSets.smoke) }
+            }
+        }
+        register('server') {
+            workingDir.set(layout.projectDirectory.dir('run/server'))
+            if (smokeTest && surveySeed != null) {
+                workingDir.set(layout.projectDirectory.dir("run/survey-$surveySeed"))
+                systemProperty 'aquaticdelight.surveySeed', surveySeed.toString()
+            }
+            if (smokeTest && providers.gradleProperty('bonitoPhase').isPresent()) {
+                workingDir.set(layout.projectDirectory.dir('run/bonito'))
+                systemProperty 'aquaticdelight.bonitoPhase', providers.gradleProperty('bonitoPhase').get()
+            }
+            args '--nogui'
+            if (smokeTest && providers.gradleProperty('basketPhase').isPresent()) {
+                systemProperty 'aquaticdelight.basketPhase', providers.gradleProperty('basketPhase').get()
+            }
+            if (finaleOnly) systemProperty 'aquaticdelight.finaleOnly', 'true'
+            if (bluefinOnly) systemProperty 'aquaticdelight.bluefinOnly', 'true'
+            if (curiosPeer) systemProperty 'aquaticdelight.curiosPeer', 'true'
+            if (smokeTest) {
+                systemProperty 'aquaticdelight.expectCurios', withCurios.toString()
+                mods.register(mod_id) { sources(sourceSets.main, sourceSets.smoke) }
+            }
+        }
+        register('data') {
+            workingDir.set(layout.projectDirectory.dir('run/data'))
+            args '--mod', mod_id, '--all', '--output', layout.projectDirectory.dir('src/generated/resources'),
+                    '--existing', layout.projectDirectory.dir('src/main/resources')
+        }
+    }
+}
+
+repositories {
+    minecraft.mavenizer(it)
+    maven fg.forgeMaven
+    maven fg.minecraftLibsMaven
+    maven {
+        name = 'Illusive Soulworks Maven'
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+    exclusiveContent {
+        forRepository {
+            flatDir { dirs 'libs' }
+        }
+        filter {
+            includeModule 'local.mods', 'aquatic_expansion-1.20.1-forge'
+            if (jeiSmoke) {
+                includeModule 'local.mods', 'jei-1.20.1-forge'
+                includeModule 'local.mods', 'mezz_config-1.20.1-forge'
+            }
+        }
+    }
+    exclusiveContent {
+        forRepository {
+            maven { url = 'https://www.cursemaven.com' }
+        }
+        filter { includeGroup 'curse.maven' }
+    }
+}
+
+dependencies {
+    implementation minecraft.dependency("net.minecraftforge:forge:$minecraft_version-$forge_version")
+    if (jeiSmoke) {
+        implementation renamer.dependency("local.mods:jei-1.20.1-forge:15.75.0.239")
+        implementation renamer.dependency("local.mods:mezz_config-1.20.1-forge:0.7.1")
+    }
+    // ForgeGradle 7 uses Renamer for SRG -> official dependency remapping.
+    // Always compile against the official release, even when old development JARs are present.
+    implementation renamer.dependency("local.mods:aquatic_expansion-1.20.1-forge:$aquatic_version")
+    implementation renamer.dependency("curse.maven:farmers-delight-398521:$farmers_file_id")
+    compileOnly renamer.dependency("top.theillusivec4.curios:curios-forge:${curios_version}:api")
+    if (withCurios) {
+        runtimeOnly renamer.dependency("top.theillusivec4.curios:curios-forge:${curios_version}")
+    }
+}
+
+renamer.mappings.from minecraft.dependency.toSrgFile
+// Released dependencies contain SRG mixin refmaps. Remap those during dev runs.
+renamer.enableMixinRefmaps {
+    config "${mod_id}.mixins.json"
+}
+
+tasks.named('processResources', ProcessResources) {
+    filteringCharset = 'UTF-8'
+    def metadata = [mod_id: mod_id, mod_name: mod_name, mod_version: mod_version, mod_license: mod_license,
+                    minecraft_version: minecraft_version, forge_range: forge_range,
+                    aquatic_version: aquatic_version,
+                    farmers_version: farmers_version,
+                    curios_version: curios_version]
+    inputs.properties(metadata)
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) { expand metadata }
+    exclude '**/.gitkeep', '.cache/**'
+}
+
+tasks.named('jar', Jar) {
+    archiveClassifier = 'unobfuscated'
+    manifest.attributes('Implementation-Title': mod_name, 'Implementation-Version': mod_version)
+    manifest.attributes('MixinConfigs': "${mod_id}.mixins.json")
+}
+renamer.classes(tasks.named('jar', Jar)) {
+    archiveClassifier = ''
+}
+tasks.register('verifyReleaseJar') {
+    dependsOn 'renameJar'
+    def release = layout.buildDirectory.file("libs/${mod_id}-${mod_version}.jar")
+    inputs.file(release)
+    inputs.property("aquaticVersion", aquatic_version)
+    doLast {
+        def contents = zipTree(release)
+        if (contents.matching { include 'aquaticdelight/AquaticDelight.class' }.isEmpty()) {
+            throw new GradleException('Release is missing its mod entry point')
+        }
+        def unexpected = contents.matching {
+            include 'top/theillusivec4/curios/**', 'data/curios_smoke/**', 'aquaticdelight/basket/*Smoke*.class',
+                    'mezz/jei/**', 'aquaticexpansion/**', 'vectorwing/farmersdelight/**', 'aquaticdelight/smoke/**',
+                    'META-INF/jarjar/**', '**/*.jar', '**/.gitkeep', '.cache/**'
+        }.files
+        if (!unexpected.empty) throw new GradleException("Unexpected files in release: $unexpected")
+        def back = contents.matching { include 'data/curios/tags/items/back.json' }.singleFile
+        if (new groovy.json.JsonSlurper().parse(back).values != ["${mod_id}:fish_basket".toString()]) {
+            throw new GradleException('Unexpected back slot items in release')
+        }
+        def metadata = contents.matching { include 'META-INF/mods.toml' }.singleFile.getText('UTF-8')
+        // Maven sorts 2.2.2-dev above 2.2.2. Exclude the matching preview explicitly.
+        def expectedRange = "[${aquatic_version},${aquatic_version}-dev),(${aquatic_version}-dev,)"
+        def expansion = metadata.split(/\[\[dependencies\./).find { it.contains('modId="aquatic_expansion"') }
+        if (!expansion?.contains("versionRange=\"$expectedRange\"") || !expansion.contains('mandatory=true')) {
+            throw new GradleException("Unexpected Aquatic Expansion release range in mods.toml")
+        }
+        if (metadata.contains('${')) throw new GradleException('Unresolved mods.toml properties')
+    }
+}
+tasks.named('check') { dependsOn 'smokeClasses', 'verifyReleaseJar' }
+tasks.named('assemble') { dependsOn 'renameJar' }
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

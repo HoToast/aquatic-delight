@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 300,
+  "experience": 0,
+  "ingredient": {
+    "item": "aquatic_delight:mackerel_slice"
+  },
+  "result": {
+    "id": "aquatic_delight:cooked_mackerel_slice",
+    "count": 1
+  }
+}

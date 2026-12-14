@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 600,
+  "experience": 0,
+  "ingredient": {
+    "item": "aquatic_delight:raw_fish_ball_skewer"
+  },
+  "result": "aquatic_delight:grilled_fish_ball_skewer"
+}

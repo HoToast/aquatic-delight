@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_delight:raw_barracuda_skewer"
+  },
+  "result": {
+    "id": "aquatic_delight:grilled_barracuda_skewer",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

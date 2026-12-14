@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#aquatic_delight:wild_scallions_low",
+  "features": "aquatic_delight:wild_scallions_low",
+  "step": "vegetal_decoration"
+}

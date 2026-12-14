@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "aquatic_delight:wild_wasabi",
+              "conditions": [
+                {
+                  "condition": "forge:can_tool_perform_action",
+                  "action": "shears_harvest"
+                }
+              ]
+            },
+            {
+              "type": "minecraft:item",
+              "name": "aquatic_delight:wasabi"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "function": "minecraft:explosion_decay"
+    }
+  ]
+}

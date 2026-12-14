@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "aquatic_delight:raw_fish_ball_skewer"
+  },
+  "result": "aquatic_delight:grilled_fish_ball_skewer"
+}

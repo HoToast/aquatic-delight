@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "aquatic_delight:raw_fish_meat"
+    },
+    {
+      "tag": "aquatic_delight:raw_fish_meat"
+    },
+    {
+      "tag": "aquatic_delight:raw_fish_meat"
+    },
+    {
+      "item": "farmersdelight:onion"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "aquatic_delight:bouillabaisse",
+    "count": 1
+  }
+}

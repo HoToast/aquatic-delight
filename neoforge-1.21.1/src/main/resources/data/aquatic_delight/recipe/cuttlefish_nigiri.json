@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:raw_cuttlefish"
+    },
+    {
+      "item": "aquatic_expansion:raw_cuttlefish"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "id": "aquatic_delight:cuttlefish_nigiri",
+    "count": 2
+  }
+}

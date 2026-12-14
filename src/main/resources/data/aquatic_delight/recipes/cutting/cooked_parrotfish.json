@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:cooked_parrotfish"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:tool_action",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "forge:tools/knives"
+    },
+    {
+      "tag": "farmersdelight:tools/knives"
+    }
+  ],
+  "result": [
+    {
+      "item": "aquatic_delight:cooked_parrotfish_slice",
+      "count": 2
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ]
+}

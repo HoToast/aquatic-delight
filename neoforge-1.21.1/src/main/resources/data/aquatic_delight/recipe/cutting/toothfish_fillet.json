@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:toothfish_fillet"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:item_ability",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "c:tools/knife"
+    },
+    {
+      "tag": "farmersdelight:tools/knives"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "aquatic_delight:toothfish_slice",
+        "count": 2
+      }
+    }
+  ]
+}

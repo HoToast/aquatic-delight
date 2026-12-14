@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "aquatic_delight:fish_paste" },
+    { "item": "minecraft:bamboo" }
+  ],
+  "result": {
+    "item": "aquatic_delight:raw_chikuwa",
+    "count": 1
+  }
+}

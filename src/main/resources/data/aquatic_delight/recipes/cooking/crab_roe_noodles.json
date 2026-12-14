@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmersdelight:raw_pasta"
+    },
+    {
+      "item": "aquatic_delight:crab_meat"
+    },
+    {
+      "item": "aquatic_delight:crab_roe"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "result": {
+    "item": "aquatic_delight:crab_roe_noodles",
+    "count": 1
+  }
+}

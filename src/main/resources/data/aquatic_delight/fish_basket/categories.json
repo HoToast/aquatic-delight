@@ -1,0 +1,95 @@
+{
+  "categories": [
+    {
+      "id": "reef",
+      "name": "gui.aquatic_delight.basket.reef",
+      "icon": "aquatic_expansion:raw_grouper",
+      "capacity": 64,
+      "items": [
+        "aquatic_expansion:raw_grouper",
+        "aquatic_expansion:raw_grouper_fillet",
+        "aquatic_delight:grouper_slice",
+        "aquatic_expansion:raw_sea_bream",
+        "aquatic_delight:sea_bream_slice",
+        "aquatic_expansion:raw_marine_angelfish",
+        "aquatic_expansion:raw_parrotfish",
+        "aquatic_delight:parrotfish_slice"
+      ]
+    },
+    {
+      "id": "pelagic",
+      "name": "gui.aquatic_delight.basket.pelagic",
+      "icon": "aquatic_expansion:raw_skipjack_tuna",
+      "capacity": 64,
+      "items": [
+        "aquatic_expansion:raw_mackerel",
+        "aquatic_delight:mackerel_slice",
+        "aquatic_expansion:raw_skipjack_tuna",
+        "aquatic_delight:skipjack_tuna_slice",
+        "aquatic_expansion:sailfish_fillet",
+        "aquatic_delight:sailfish_slice",
+        "aquatic_expansion:raw_shark_steak",
+        "aquatic_delight:shark_slice",
+        "aquatic_expansion:raw_barracuda",
+        "aquatic_delight:barracuda_cut",
+        "aquatic_expansion:toothfish_fillet",
+        "aquatic_delight:toothfish_slice",
+        { "item": "aquatic_expansion:raw_tuna_steak", "optional": true },
+        "aquatic_delight:bluefin_tuna_slice"
+      ]
+    },
+    {
+      "id": "vanilla",
+      "name": "gui.aquatic_delight.basket.vanilla",
+      "icon": "minecraft:cod",
+      "capacity": 64,
+      "items": [
+        "minecraft:cod",
+        "farmersdelight:cod_slice",
+        "minecraft:salmon",
+        "farmersdelight:salmon_slice",
+        "minecraft:tropical_fish"
+      ]
+    },
+    {
+      "id": "deep",
+      "name": "gui.aquatic_delight.basket.deep",
+      "icon": "aquatic_expansion:raw_anglerfish",
+      "capacity": 64,
+      "items": [
+        "aquatic_expansion:raw_hairtail",
+        "aquatic_delight:hairtail_cut",
+        "aquatic_expansion:raw_anglerfish",
+        "aquatic_delight:anglerfish_slice"
+      ]
+    },
+    {
+      "id": "misc",
+      "name": "gui.aquatic_delight.basket.misc",
+      "icon": "aquatic_expansion:raw_swimming_crab",
+      "capacity": 64,
+      "items": [
+        "aquatic_expansion:raw_cuttlefish",
+        "aquatic_expansion:raw_swimming_crab",
+        "aquatic_expansion:raw_brown_crab",
+        "aquatic_expansion:raw_sea_urchin",
+        "aquatic_expansion:raw_king_crab_leg",
+        "aquatic_expansion:raw_oyster",
+        "aquatic_delight:crab_meat",
+        "aquatic_delight:crab_roe",
+        "aquatic_delight:sea_urchin_roe",
+        "aquatic_delight:cuttlefish_tentacles"
+      ]
+    },
+    {
+      "id": "processed",
+      "name": "gui.aquatic_delight.basket.processed",
+      "icon": "aquatic_delight:fish_paste",
+      "capacity": 64,
+      "items": [
+        "aquatic_delight:fish_paste",
+        "aquatic_delight:fish_ball"
+      ]
+    }
+  ]
+}

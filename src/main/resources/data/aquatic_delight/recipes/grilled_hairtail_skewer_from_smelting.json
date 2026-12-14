@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": { "item": "aquatic_delight:raw_hairtail_skewer" },
+  "result": "aquatic_delight:grilled_hairtail_skewer",
+  "experience": 0.35,
+  "cookingtime": 200
+}

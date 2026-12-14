@@ -1,0 +1,22 @@
+{
+  "values": {
+    "aquatic_delight:scallion": {
+      "chance": 0.65
+    },
+    "aquatic_delight:chopped_scallions": {
+      "chance": 0.3
+    },
+    "aquatic_delight:wasabi": {
+      "chance": 0.65
+    },
+    "aquatic_delight:wasabi_paste": {
+      "chance": 0.3
+    },
+    "aquatic_delight:wild_scallions": {
+      "chance": 0.65
+    },
+    "aquatic_delight:wild_wasabi": {
+      "chance": 0.65
+    }
+  }
+}

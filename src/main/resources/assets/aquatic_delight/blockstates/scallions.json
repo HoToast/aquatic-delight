@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "aquatic_delight:block/scallions_stage0"
+    },
+    "age=1": {
+      "model": "aquatic_delight:block/scallions_stage0"
+    },
+    "age=2": {
+      "model": "aquatic_delight:block/scallions_stage1"
+    },
+    "age=3": {
+      "model": "aquatic_delight:block/scallions_stage1"
+    },
+    "age=4": {
+      "model": "aquatic_delight:block/scallions_stage2"
+    },
+    "age=5": {
+      "model": "aquatic_delight:block/scallions_stage2"
+    },
+    "age=6": {
+      "model": "aquatic_delight:block/scallions_stage3"
+    },
+    "age=7": {
+      "model": "aquatic_delight:block/scallions_stage3"
+    }
+  }
+}

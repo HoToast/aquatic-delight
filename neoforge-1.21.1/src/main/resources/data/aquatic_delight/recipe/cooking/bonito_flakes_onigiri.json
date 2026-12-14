@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.3,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "aquatic_delight:bonito_flakes"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "id": "aquatic_delight:bonito_flakes_onigiri",
+    "count": 2
+  }
+}

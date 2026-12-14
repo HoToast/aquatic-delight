@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    { "item": "farmersdelight:raw_pasta" },
+    [
+      { "item": "aquatic_delight:bluefin_tuna_slice" },
+      { "item": "aquatic_delight:skipjack_tuna_slice" }
+    ],
+    { "item": "farmersdelight:tomato" },
+    { "item": "farmersdelight:onion" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": {
+    "item": "aquatic_delight:tuna_pasta",
+    "count": 1
+  }
+}

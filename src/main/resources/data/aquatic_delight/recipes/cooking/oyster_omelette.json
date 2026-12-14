@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:raw_oyster"
+    },
+    {
+      "item": "aquatic_expansion:raw_oyster"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "aquatic_delight:oyster_omelette",
+    "count": 2
+  }
+}

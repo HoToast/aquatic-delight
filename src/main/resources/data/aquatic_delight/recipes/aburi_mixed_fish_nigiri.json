@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:cooked_tropical_fish"
+    },
+    {
+      "item": "aquatic_expansion:cooked_tropical_fish"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "item": "aquatic_delight:aburi_mixed_fish_nigiri",
+    "count": 2
+  }
+}

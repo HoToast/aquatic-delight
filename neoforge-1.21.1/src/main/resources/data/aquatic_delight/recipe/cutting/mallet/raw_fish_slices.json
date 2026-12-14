@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "tag": "aquatic_delight:raw_fish_slices"
+    }
+  ],
+  "tool": {
+    "tag": "aquatic_delight:meat_mallets"
+  },
+  "result": [
+    {
+      "item": {
+        "id": "aquatic_delight:fish_paste",
+        "count": 1
+      }
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:block.packed_mud.place"
+  }
+}

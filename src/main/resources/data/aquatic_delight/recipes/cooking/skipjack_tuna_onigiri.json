@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredients": [
+    { "item": "farmersdelight:rice" },
+    { "item": "minecraft:dried_kelp" },
+    { "item": "aquatic_delight:skipjack_tuna_slice" }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "aquatic_delight:skipjack_tuna_onigiri",
+    "count": 2
+  }
+}

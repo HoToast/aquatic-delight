@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "farmersdelight:cod_slice",
+    "aquatic_delight:sea_bream_slice",
+    "aquatic_delight:grouper_slice",
+    "aquatic_delight:toothfish_slice",
+    "aquatic_delight:shark_slice",
+    "aquatic_delight:parrotfish_slice",
+    "aquatic_delight:anglerfish_slice",
+    "aquatic_delight:sailfish_slice"
+  ]
+}

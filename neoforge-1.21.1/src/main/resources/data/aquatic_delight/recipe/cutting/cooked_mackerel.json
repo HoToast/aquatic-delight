@@ -1,0 +1,34 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:cooked_mackerel"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:item_ability",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "c:tools/knife"
+    },
+    {
+      "tag": "farmersdelight:tools/knives"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "aquatic_delight:cooked_mackerel_slice",
+        "count": 2
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:bone_meal",
+        "count": 1
+      }
+    }
+  ]
+}

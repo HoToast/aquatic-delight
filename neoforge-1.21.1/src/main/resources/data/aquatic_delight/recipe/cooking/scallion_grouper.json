@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    {
+      "item": "aquatic_delight:grouper_slice"
+    },
+    {
+      "item": "aquatic_delight:grouper_slice"
+    },
+    {
+      "item": "aquatic_delight:scallion"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "aquatic_delight:scallion_grouper",
+    "count": 1
+  }
+}

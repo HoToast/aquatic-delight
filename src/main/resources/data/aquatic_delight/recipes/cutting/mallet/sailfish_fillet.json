@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:sailfish_fillet"
+    }
+  ],
+  "tool": {
+    "tag": "aquatic_delight:meat_mallets"
+  },
+  "result": [
+    {
+      "item": "aquatic_delight:fish_paste",
+      "count": 2
+    }
+  ],
+  "sound": "minecraft:block.packed_mud.place"
+}

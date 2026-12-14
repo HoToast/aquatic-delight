@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    { "item": "aquatic_delight:hairtail_cut" },
+    { "item": "aquatic_delight:hairtail_cut" },
+    { "item": "minecraft:sugar" },
+    { "item": "farmersdelight:onion" },
+    { "item": "aquatic_delight:chopped_scallions" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": {
+    "item": "aquatic_delight:braised_hairtail",
+    "count": 1
+  }
+}

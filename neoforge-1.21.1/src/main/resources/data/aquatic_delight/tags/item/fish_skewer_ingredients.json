@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "aquatic_expansion:raw_mackerel",
+    "minecraft:cod",
+    "minecraft:salmon",
+    "aquatic_expansion:raw_marine_angelfish",
+    "aquatic_expansion:raw_parrotfish"
+  ]
+}

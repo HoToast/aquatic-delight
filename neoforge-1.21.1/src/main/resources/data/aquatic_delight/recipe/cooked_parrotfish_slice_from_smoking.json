@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 50,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "aquatic_delight:parrotfish_slice"
+  },
+  "result": {
+    "id": "aquatic_delight:cooked_parrotfish_slice",
+    "count": 1
+  }
+}

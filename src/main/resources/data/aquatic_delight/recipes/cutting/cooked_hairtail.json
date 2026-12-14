@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:cooked_hairtail"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:tool_action",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "forge:tools/knives"
+    },
+    {
+      "tag": "farmersdelight:tools/knives"
+    }
+  ],
+  "result": [
+    {
+      "item": "aquatic_delight:cooked_hairtail_cut",
+      "count": 3
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "aquatic_delight:skewers"
+    },
+    {
+      "item": "aquatic_expansion:raw_cuttlefish"
+    },
+    {
+      "tag": "aquatic_delight:scallion_ingredients"
+    }
+  ],
+  "result": {
+    "id": "aquatic_delight:raw_cuttlefish_skewer",
+    "count": 1
+  }
+}

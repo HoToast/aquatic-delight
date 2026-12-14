@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 300,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "farmersdelight:cod_slice"
+  },
+  "result": {
+    "id": "farmersdelight:cooked_cod_slice",
+    "count": 1
+  }
+}

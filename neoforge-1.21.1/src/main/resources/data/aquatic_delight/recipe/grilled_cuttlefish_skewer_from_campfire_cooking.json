@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_delight:raw_cuttlefish_skewer"
+  },
+  "result": {
+    "id": "aquatic_delight:grilled_cuttlefish_skewer",
+    "count": 1
+  },
+  "experience": 0,
+  "cookingtime": 600
+}

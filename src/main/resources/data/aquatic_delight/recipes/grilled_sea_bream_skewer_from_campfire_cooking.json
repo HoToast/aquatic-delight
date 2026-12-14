@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_delight:raw_sea_bream_skewer"
+  },
+  "result": "aquatic_delight:grilled_sea_bream_skewer",
+  "experience": 0,
+  "cookingtime": 600
+}

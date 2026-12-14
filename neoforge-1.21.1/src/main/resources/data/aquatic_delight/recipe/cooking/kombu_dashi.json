@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 100,
+  "experience": 0.3,
+  "ingredients": [
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "aquatic_delight:bonito_flakes"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "aquatic_delight:kombu_dashi",
+    "count": 1
+  }
+}

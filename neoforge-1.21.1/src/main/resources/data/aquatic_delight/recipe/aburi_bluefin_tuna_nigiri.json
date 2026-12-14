@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "aquatic_delight:cooked_bluefin_tuna_slice"
+    },
+    {
+      "item": "aquatic_delight:cooked_bluefin_tuna_slice"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "id": "aquatic_delight:aburi_bluefin_tuna_nigiri",
+    "count": 2
+  }
+}

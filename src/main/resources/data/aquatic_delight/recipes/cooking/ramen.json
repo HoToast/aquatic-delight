@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 300,
+  "experience": 1.2,
+  "ingredients": [
+    { "item": "farmersdelight:raw_pasta" },
+    { "item": "aquatic_delight:narutomaki" },
+    { "item": "minecraft:egg" },
+    { "item": "aquatic_delight:bonito_flakes" },
+    { "item": "aquatic_delight:chopped_scallions" },
+    { "item": "minecraft:dried_kelp" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": { "item": "aquatic_delight:ramen", "count": 1 }
+}

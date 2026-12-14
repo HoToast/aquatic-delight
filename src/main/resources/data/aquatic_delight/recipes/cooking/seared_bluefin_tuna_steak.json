@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cooking",
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "aquatic_expansion:raw_tuna_steak"
+    }
+  ],
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    { "item": "aquatic_expansion:raw_tuna_steak" },
+    { "item": "farmersdelight:onion" },
+    { "item": "farmersdelight:tomato" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": {
+    "item": "aquatic_delight:seared_bluefin_tuna_steak",
+    "count": 1
+  }
+}

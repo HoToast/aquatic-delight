@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.6,
+  "ingredients": [
+    { "item": "aquatic_delight:fish_paste" },
+    { "item": "farmersdelight:wheat_dough" },
+    { "item": "aquatic_delight:chopped_scallions" }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "aquatic_delight:fish_dumplings",
+    "count": 2
+  }
+}

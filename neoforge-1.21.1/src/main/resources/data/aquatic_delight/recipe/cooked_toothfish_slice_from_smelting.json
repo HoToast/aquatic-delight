@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "aquatic_delight:toothfish_slice"
+  },
+  "result": {
+    "id": "aquatic_delight:cooked_toothfish_slice",
+    "count": 1
+  }
+}

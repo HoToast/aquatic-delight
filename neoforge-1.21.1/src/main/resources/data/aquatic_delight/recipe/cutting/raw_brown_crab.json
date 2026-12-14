@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:raw_brown_crab"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:item_ability",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "c:tools/knife"
+    },
+    {
+      "tag": "farmersdelight:tools/knives"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "aquatic_delight:crab_meat",
+        "count": 3
+      }
+    },
+    {
+      "item": {
+        "id": "aquatic_delight:crab_roe",
+        "count": 2
+      },
+      "chance": 0.5
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "aquatic_delight:wild_crop_patch",
+  "config": {
+    "plant": {
+      "Name": "aquatic_delight:wild_scallions"
+    },
+    "biomes": "#aquatic_delight:wild_scallions_low",
+    "ground": "#aquatic_delight:wild_scallions_soil",
+    "count": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 8
+    },
+    "radius": 4
+  }
+}

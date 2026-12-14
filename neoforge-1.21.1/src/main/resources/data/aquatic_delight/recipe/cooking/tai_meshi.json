@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:raw_sea_bream"
+    },
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "aquatic_delight:kombu_dashi"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "aquatic_delight:tai_meshi",
+    "count": 1
+  }
+}

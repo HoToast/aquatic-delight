@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "tag": "aquatic_delight:raw_crab_meat"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "aquatic_delight:crab_fried_rice",
+    "count": 1
+  }
+}

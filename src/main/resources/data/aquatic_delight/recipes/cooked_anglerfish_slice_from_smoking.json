@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 50,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "aquatic_delight:anglerfish_slice"
+  },
+  "result": "aquatic_delight:cooked_anglerfish_slice"
+}

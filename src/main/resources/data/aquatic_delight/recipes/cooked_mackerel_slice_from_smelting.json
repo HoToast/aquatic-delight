@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 100,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "aquatic_delight:mackerel_slice"
+  },
+  "result": "aquatic_delight:cooked_mackerel_slice"
+}

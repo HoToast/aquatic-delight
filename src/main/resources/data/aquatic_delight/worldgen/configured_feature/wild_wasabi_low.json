@@ -1,0 +1,19 @@
+{
+  "type": "aquatic_delight:wild_crop_patch",
+  "config": {
+    "plant": {
+      "Name": "aquatic_delight:wild_wasabi"
+    },
+    "biomes": "#aquatic_delight:wild_wasabi_low",
+    "ground": "#aquatic_delight:wild_wasabi_soil",
+    "count": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 2,
+        "max_inclusive": 5
+      }
+    },
+    "radius": 3,
+    "water_radius": 2
+  }
+}

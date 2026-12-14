@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#aquatic_delight:wild_wasabi_medium",
+  "features": "aquatic_delight:wild_wasabi_medium",
+  "step": "vegetal_decoration"
+}

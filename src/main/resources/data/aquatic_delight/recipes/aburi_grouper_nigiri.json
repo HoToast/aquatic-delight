@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "aquatic_delight:cooked_grouper_slice"
+    },
+    {
+      "item": "aquatic_delight:cooked_grouper_slice"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "item": "aquatic_delight:aburi_grouper_nigiri",
+    "count": 2
+  }
+}

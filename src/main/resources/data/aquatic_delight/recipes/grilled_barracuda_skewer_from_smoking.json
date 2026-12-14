@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": { "item": "aquatic_delight:raw_barracuda_skewer" },
+  "result": "aquatic_delight:grilled_barracuda_skewer",
+  "experience": 0.35,
+  "cookingtime": 100
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": { "item": "aquatic_delight:raw_chikuwa" },
+  "result": "aquatic_delight:chikuwa",
+  "experience": 0,
+  "cookingtime": 600
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:carrot",
+    "farmersdelight:tomato",
+    "farmersdelight:onion",
+    "farmersdelight:cabbage",
+    "farmersdelight:cabbage_leaf",
+    "aquatic_delight:scallion",
+    "aquatic_delight:chopped_scallions"
+  ]
+}

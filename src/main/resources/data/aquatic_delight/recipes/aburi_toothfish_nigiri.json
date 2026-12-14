@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "aquatic_delight:cooked_toothfish_slice"
+    },
+    {
+      "item": "aquatic_delight:cooked_toothfish_slice"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "item": "aquatic_delight:aburi_toothfish_nigiri",
+    "count": 2
+  }
+}

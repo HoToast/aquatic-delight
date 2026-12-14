@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "aquatic_delight:cuttlefish_tentacles"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    },
+    {
+      "item": "aquatic_delight:bonito_flakes"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "id": "aquatic_delight:takoyaki",
+    "count": 2
+  }
+}

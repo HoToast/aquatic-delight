@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:raw_mackerel"
+    }
+  ],
+  "tool": {
+    "tag": "aquatic_delight:meat_mallets"
+  },
+  "result": [
+    {
+      "item": {
+        "id": "aquatic_delight:fish_paste",
+        "count": 2
+      }
+    },
+    {
+      "item": {
+        "id": "minecraft:bone_meal",
+        "count": 1
+      }
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:block.packed_mud.place"
+  }
+}

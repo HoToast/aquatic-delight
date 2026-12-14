@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      {
+        "item": "aquatic_delight:bluefin_tuna_slice"
+      },
+      {
+        "item": "aquatic_delight:skipjack_tuna_slice"
+      }
+    ],
+    [
+      {
+        "item": "aquatic_delight:bluefin_tuna_slice"
+      },
+      {
+        "item": "aquatic_delight:skipjack_tuna_slice"
+      }
+    ],
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    },
+    {
+      "item": "aquatic_delight:wasabi_paste"
+    }
+  ],
+  "result": {
+    "id": "aquatic_delight:negitoro",
+    "count": 2
+  }
+}

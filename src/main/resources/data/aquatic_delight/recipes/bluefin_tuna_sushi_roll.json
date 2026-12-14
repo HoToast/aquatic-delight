@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RCR",
+    "KKK"
+  ],
+  "key": {
+    "R": { "item": "farmersdelight:cooked_rice" },
+    "C": { "item": "aquatic_delight:bluefin_tuna_slice" },
+    "K": { "item": "minecraft:dried_kelp" }
+  },
+  "result": {
+    "item": "aquatic_delight:bluefin_tuna_sushi_roll",
+    "count": 1
+  }
+}

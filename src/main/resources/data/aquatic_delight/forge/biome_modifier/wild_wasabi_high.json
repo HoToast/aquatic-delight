@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#aquatic_delight:wild_wasabi_high",
+  "features": "aquatic_delight:wild_wasabi_high",
+  "step": "vegetal_decoration"
+}

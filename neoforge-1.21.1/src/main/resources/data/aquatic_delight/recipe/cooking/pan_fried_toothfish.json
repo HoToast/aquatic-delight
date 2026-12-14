@@ -1,0 +1,22 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    {
+      "item": "aquatic_expansion:toothfish_fillet"
+    },
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "aquatic_delight:pan_fried_toothfish",
+    "count": 1
+  }
+}

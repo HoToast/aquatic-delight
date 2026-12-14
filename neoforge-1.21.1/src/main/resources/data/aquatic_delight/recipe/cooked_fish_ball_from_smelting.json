@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_delight:fish_ball"
+  },
+  "result": {
+    "id": "aquatic_delight:cooked_fish_ball",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

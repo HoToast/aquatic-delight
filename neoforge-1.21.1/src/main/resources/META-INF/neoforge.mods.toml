@@ -1,0 +1,47 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="aquatic_delight"
+version="${mod_version}"
+displayName="Aquatic Delight"
+description="Adds seafood recipes, crops and a fish basket to Aquatic Expansion and Farmer's Delight. Equip the basket with Curios to collect seafood automatically."
+
+[[mixins]]
+config="aquatic_delight.mixins.json"
+
+[[dependencies.aquatic_delight]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.aquatic_delight]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},21.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.aquatic_delight]]
+modId="aquatic_expansion"
+type="required"
+versionRange="[${aquatic_version},${aquatic_version}-dev),(${aquatic_version}-dev,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.aquatic_delight]]
+modId="farmersdelight"
+type="required"
+versionRange="[${farmers_version}]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.aquatic_delight]]
+modId="curios"
+type="optional"
+versionRange="[${curios_version},10)"
+ordering="AFTER"
+side="BOTH"

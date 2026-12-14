@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredients": [
+    {
+      "item": "aquatic_delight:fish_paste"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "id": "aquatic_delight:satsuma_age",
+    "count": 2
+  }
+}

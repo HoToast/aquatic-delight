@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "aquatic_delight:hairtail_cut" },
+    { "item": "aquatic_delight:hairtail_cut" },
+    { "tag": "aquatic_delight:skewers" },
+    { "tag": "aquatic_delight:scallion_ingredients" }
+  ],
+  "result": {
+    "item": "aquatic_delight:raw_hairtail_skewer",
+    "count": 1
+  }
+}

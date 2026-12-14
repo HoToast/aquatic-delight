@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 50,
+  "experience": 0.2,
+  "ingredient": {
+    "item": "aquatic_delight:shark_slice"
+  },
+  "result": {
+    "id": "aquatic_delight:cooked_shark_slice",
+    "count": 1
+  }
+}

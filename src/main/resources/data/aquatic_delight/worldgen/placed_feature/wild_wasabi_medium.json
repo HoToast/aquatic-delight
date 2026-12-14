@@ -1,0 +1,12 @@
+{
+  "feature": "aquatic_delight:wild_wasabi_medium",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 16
+    },
+    {
+      "type": "minecraft:in_square"
+    }
+  ]
+}

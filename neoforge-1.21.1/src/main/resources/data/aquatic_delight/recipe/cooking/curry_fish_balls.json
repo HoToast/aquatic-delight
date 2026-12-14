@@ -1,0 +1,31 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.8,
+  "ingredients": [
+    {
+      "item": "aquatic_delight:fish_ball"
+    },
+    {
+      "item": "aquatic_delight:fish_ball"
+    },
+    {
+      "item": "aquatic_delight:fish_ball"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "farmersdelight:onion"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "aquatic_delight:curry_fish_balls",
+    "count": 1
+  }
+}

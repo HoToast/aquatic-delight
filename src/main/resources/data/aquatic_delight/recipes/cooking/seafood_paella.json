@@ -1,0 +1,30 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 300,
+  "experience": 1.2,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "tag": "aquatic_delight:raw_fish_slices"
+    },
+    {
+      "item": "aquatic_delight:crab_meat"
+    },
+    {
+      "item": "aquatic_expansion:raw_oyster"
+    },
+    {
+      "item": "farmersdelight:tomato"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "result": {
+    "item": "aquatic_delight:seafood_paella",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "aquatic_delight:raw_fish_ball_skewer"
+  },
+  "result": "aquatic_delight:grilled_fish_ball_skewer"
+}

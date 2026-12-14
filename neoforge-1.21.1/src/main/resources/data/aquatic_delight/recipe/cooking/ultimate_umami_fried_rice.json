@@ -1,0 +1,34 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 400,
+  "experience": 2,
+  "ingredients": [
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "aquatic_delight:crab_roe"
+    },
+    {
+      "item": "aquatic_expansion:raw_king_crab_leg"
+    },
+    {
+      "item": "aquatic_delight:sea_urchin_roe"
+    },
+    {
+      "item": "aquatic_delight:bonito_flakes"
+    },
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "result": {
+    "id": "aquatic_delight:ultimate_umami_fried_rice",
+    "count": 1
+  }
+}

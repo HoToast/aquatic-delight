@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_delight:fish_ball"
+  },
+  "result": "aquatic_delight:cooked_fish_ball",
+  "experience": 0,
+  "cookingtime": 600
+}

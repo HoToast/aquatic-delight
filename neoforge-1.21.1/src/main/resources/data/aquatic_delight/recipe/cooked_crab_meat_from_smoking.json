@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_delight:crab_meat"
+  },
+  "result": {
+    "id": "aquatic_delight:cooked_crab_meat",
+    "count": 1
+  },
+  "experience": 0.2,
+  "cookingtime": 50
+}

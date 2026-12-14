@@ -1,0 +1,16 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.2,
+  "ingredients": [
+    { "item": "aquatic_expansion:toothfish_fillet" },
+    { "tag": "forge:milk" },
+    { "item": "farmersdelight:onion" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": {
+    "item": "aquatic_delight:creamy_toothfish",
+    "count": 1
+  }
+}

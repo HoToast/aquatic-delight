@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_expansion:cooked_skipjack_tuna"
+  },
+  "result": "aquatic_delight:dried_bonito",
+  "experience": 0.5,
+  "cookingtime": 400
+}

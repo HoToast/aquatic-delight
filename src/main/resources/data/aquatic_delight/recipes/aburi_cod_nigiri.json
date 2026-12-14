@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "farmersdelight:cooked_cod_slice"
+    },
+    {
+      "item": "farmersdelight:cooked_cod_slice"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "result": {
+    "item": "aquatic_delight:aburi_cod_nigiri",
+    "count": 2
+  }
+}

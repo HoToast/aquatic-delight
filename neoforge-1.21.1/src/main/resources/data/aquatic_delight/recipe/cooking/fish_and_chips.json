@@ -1,0 +1,27 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "tag": "aquatic_delight:fish_and_chips_ingredients"
+    },
+    {
+      "tag": "aquatic_delight:fish_and_chips_ingredients"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "id": "aquatic_delight:fish_and_chips",
+    "count": 2
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "aquatic_delight:barracuda_cut"
+    },
+    {
+      "item": "aquatic_delight:barracuda_cut"
+    },
+    {
+      "tag": "aquatic_delight:skewers"
+    },
+    {
+      "tag": "aquatic_delight:scallion_ingredients"
+    }
+  ],
+  "result": {
+    "id": "aquatic_delight:raw_barracuda_skewer",
+    "count": 1
+  }
+}

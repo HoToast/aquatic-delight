@@ -1,0 +1,107 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = mod_version
+group = mod_group_id
+base.archivesName = "${mod_id}-${minecraft_version}-neoforge"
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+def testPort = providers.gradleProperty('testPort').orNull
+def mechanicsOnly = providers.gradleProperty('mechanicsOnly').isPresent()
+def recipesOnly = providers.gradleProperty('recipesOnly').isPresent()
+def smokeEnabled = providers.gradleProperty('smoke').isPresent()
+def curios = !providers.gradleProperty('withoutCurios').isPresent()
+def jei = providers.gradleProperty('jei').isPresent()
+sourceSets {
+    smoke {
+        if (jei) java.srcDir 'src/jeiSmoke/java'
+
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.minecraft_version
+    }
+    runs {
+        client {
+            client()
+            gameDirectory = file('run/client')
+            if (smokeEnabled && jei && testPort != null) {
+                systemProperty 'aquaticdelight.join', 'true'
+                programArguments.addAll '--quickPlayMultiplayer', "127.0.0.1:${Integer.parseInt(testPort)}".toString()
+            }
+            programArguments.addAll '--width', '1152', '--height', '648'
+        }
+        server {
+            server()
+            gameDirectory = file(curios ? 'run/server' : 'run/server-plain')
+            programArgument '--nogui'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+            if (smokeEnabled) {
+                systemProperty 'aquaticdelight.curios', curios.toString()
+                systemProperty 'aquaticdelight.mechanicsOnly', mechanicsOnly.toString()
+                systemProperty 'aquaticdelight.recipesOnly', recipesOnly.toString()
+            }
+        }
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+            if (smokeEnabled) sourceSet sourceSets.smoke
+        }
+    }
+}
+
+dependencies {
+    implementation files("libs/aquatic_expansion-${minecraft_version}-neoforge-${aquatic_version}.jar")
+    implementation files("libs/FarmersDelight-${minecraft_version}-${farmers_version}.jar")
+    def curiosMod = files("libs/curios-neoforge-${curios_version}.jar")
+    compileOnly curiosMod
+    if (curios) runtimeOnly curiosMod
+    if (jei) {
+        def jeiMod = files("libs/jei-${minecraft_version}-neoforge-${jei_version}.jar")
+        smokeCompileOnly jeiMod
+        runtimeOnly jeiMod
+    }
+}
+
+tasks.named('processResources', ProcessResources) {
+    def props = [mod_version: mod_version, neo_version: neo_version, aquatic_version: aquatic_version,
+                 farmers_version: farmers_version, curios_version: curios_version, minecraft_version: minecraft_version]
+    inputs.properties(props)
+    filesMatching('META-INF/neoforge.mods.toml') { expand props }
+    exclude '**/.gitkeep'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.register('verifyReleaseJar') {
+    dependsOn jar
+    def target = tasks.named('jar', Jar).flatMap { it.archiveFile }
+    inputs.file(target)
+    doLast {
+        def tree = zipTree(target.get())
+        def extra = tree.matching {
+            include 'aquaticdelight/smoke/**', '**/*Smoke*.class', 'top/theillusivec4/**',
+                    'mezz/jei/**', 'aquaticexpansion/**', 'vectorwing/**', '**/*.jar', 'META-INF/mods.toml'
+        }.files
+        if (extra) throw new GradleException("Unexpected release content: $extra")
+        if (tree.matching { include 'data/*/recipe/**/*.json' }.files.size() != 208)
+            throw new GradleException('Expected 208 recipes')
+        def meta = tree.matching { include 'META-INF/neoforge.mods.toml' }.singleFile.getText('UTF-8')
+        if (meta.contains('${') || !meta.contains("versionRange=\"[${aquatic_version},${aquatic_version}-dev),(${aquatic_version}-dev,)\""))
+            throw new GradleException('Unexpected metadata')
+    }
+}
+check.dependsOn verifyReleaseJar

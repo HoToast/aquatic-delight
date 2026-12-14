@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "cookingtime": 300,
+  "experience": 0,
+  "ingredient": {
+    "item": "aquatic_delight:hairtail_cut"
+  },
+  "result": "aquatic_delight:cooked_hairtail_cut"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "aquatic_delight:crab_meat"
+  },
+  "result": "aquatic_delight:cooked_crab_meat",
+  "experience": 0.2,
+  "cookingtime": 100
+}

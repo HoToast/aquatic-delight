@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    { "item": "farmersdelight:raw_pasta" },
+    { "item": "farmersdelight:salmon_slice" },
+    { "tag": "forge:milk" },
+    { "item": "farmersdelight:onion" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": {
+    "item": "aquatic_delight:creamy_salmon_pasta",
+    "count": 1
+  }
+}

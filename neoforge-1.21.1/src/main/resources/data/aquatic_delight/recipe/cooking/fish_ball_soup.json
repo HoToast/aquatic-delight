@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredients": [
+    {
+      "item": "aquatic_delight:fish_ball"
+    },
+    {
+      "item": "aquatic_delight:fish_ball"
+    },
+    {
+      "item": "aquatic_delight:fish_ball"
+    },
+    {
+      "item": "aquatic_delight:chopped_scallions"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "aquatic_delight:fish_ball_soup",
+    "count": 1
+  }
+}

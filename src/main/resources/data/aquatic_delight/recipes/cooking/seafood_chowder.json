@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 300,
+  "experience": 1.5,
+  "ingredients": [
+    { "tag": "aquatic_delight:raw_fish_slices" },
+    { "item": "aquatic_delight:crab_meat" },
+    { "item": "aquatic_expansion:raw_oyster" },
+    { "tag": "forge:milk" },
+    { "item": "minecraft:potato" },
+    { "item": "farmersdelight:onion" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": {
+    "item": "aquatic_delight:seafood_chowder",
+    "count": 1
+  }
+}

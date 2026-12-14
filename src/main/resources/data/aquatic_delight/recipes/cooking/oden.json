@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 300,
+  "experience": 1.5,
+  "ingredients": [
+    { "item": "aquatic_delight:kombu_dashi" },
+    { "item": "aquatic_delight:fish_ball" },
+    { "item": "aquatic_delight:chikuwa" },
+    { "item": "aquatic_delight:satsuma_age" },
+    { "item": "aquatic_delight:fish_tofu" },
+    { "item": "minecraft:egg" }
+  ],
+  "recipe_book_tab": "meals",
+  "container": { "item": "minecraft:bowl" },
+  "result": {
+    "item": "aquatic_delight:oden",
+    "count": 1
+  }
+}

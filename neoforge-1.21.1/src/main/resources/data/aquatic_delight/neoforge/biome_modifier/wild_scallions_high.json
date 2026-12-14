@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#aquatic_delight:wild_scallions_high",
+  "features": "aquatic_delight:wild_scallions_high",
+  "step": "vegetal_decoration"
+}

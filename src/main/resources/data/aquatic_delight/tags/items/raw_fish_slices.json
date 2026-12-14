@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "aquatic_delight:mackerel_slice",
+    "aquatic_delight:skipjack_tuna_slice",
+    "aquatic_delight:bluefin_tuna_slice",
+    "aquatic_delight:sailfish_slice",
+    "aquatic_delight:shark_slice",
+    "aquatic_delight:grouper_slice",
+    "aquatic_delight:sea_bream_slice",
+    "aquatic_delight:parrotfish_slice",
+    "aquatic_delight:toothfish_slice",
+    "aquatic_delight:anglerfish_slice",
+    "farmersdelight:cod_slice",
+    "farmersdelight:salmon_slice"
+  ]
+}
